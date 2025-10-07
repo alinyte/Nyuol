@@ -1,0 +1,988 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive IT Portfolio</title>
+    <style>
+        :root {
+            --primary: #6a11cb;
+            --secondary: #2575fc;
+            --accent: #ff3e7f;
+            --text: #ffffff;
+            --bg: #0f172a;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, var(--bg), #1e293b);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            perspective: 1000px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 2rem 0;
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(to right, var(--accent), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 15px rgba(255, 62, 127, 0.3);
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            letter-spacing: 2px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .card {
+            background: rgba(30, 41, 59, 0.7);
+            border-radius: 20px;
+            padding: 2rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .card h2 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        
+        .skill {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .projects img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 1rem;
+            border: 2px solid var(--accent);
+        }
+        
+        .contact {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 62, 127, 0.1);
+            border-radius: 20px;
+            margin-top: 2rem;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .social-links a {
+            color: var(--accent);
+            font-size: 2rem;
+            transition: transform 0.3s;
+        }
+        
+        .social-links a:hover {
+            transform: scale(1.2);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        
+        /* Shake animation */
+        @keyframes tilt-shake {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(1deg); }
+            75% { transform: rotate(-1deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ALEX RIVERA</h1>
+            <div class="tagline">Full Stack Developer & AI Enthusiast</div>
+        </header>
+        
+        <div class="grid">
+            <div class="card about">
+                <h2>About Me</h2>
+                <p>Computer Science graduate specializing in cloud solutions and machine learning. Passionate about creating efficient systems that solve real-world problems. Currently exploring quantum computing applications.</p>
+                <div class="skills">
+                    <div class="skill">Python</div>
+                    <div class="skill">JavaScript</div>
+                    <div class="skill">AWS</div>
+                    <div class="skill">React</div>
+                    <div class="skill">TensorFlow</div>
+                    <div class="skill">Docker</div>
+                </div>
+            </div>
+            
+            <div class="card projects">
+                <h2>Featured Projects</h2>
+                <div class="project">
+                    <img src="https://source.unsplash.com/random/?code,programming" alt="Code Project">
+                    <h3>Neural Network Visualizer</h3>
+                    <p>Interactive tool for visualizing deep learning architectures with real-time performance metrics.</p>
+                </div>
+            </div>
+            
+            <div class="card education">
+                <h2>Education</h2>
+                <p><strong>MSc Computer Science</strong><br>Tech University (2021-2023)</p>
+                <p><strong>BSc Software Engineering</strong><br>State College (2017-2021)</p>
+                <div class="skills">
+                    <div class="skill">Machine Learning</div>
+                    <div class="skill">Distributed Systems</div>
+                    <div class="skill">Cybersecurity</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="contact">
+            <h2>Get In Touch</h2>
+            <p>Looking for collaboration or have an interesting project? Let's connect!</p>
+            <div class="social-links">
+                <a href="#">📧</a>
+                <a href="#">💼</a>
+                <a href="#">🐙</a>
+                <a href="#">🐦</a>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 Alex Rivera | Made with 🖥️ and ❤️</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.querySelector('.container');
+            const cards = document.querySelectorAll('.card');
+            
+            // Device motion detection
+            if (window.DeviceMotionEvent) {
+                window.addEventListener('devicemotion', (e) => {
+                    const acceleration = e.accelerationIncludingGravity;
+                    const tiltX = acceleration.x * 0.1;
+                    const tiltY = acceleration.y * 0.1;
+                    
+                    // Apply tilt effect to all cards
+                    cards.forEach(card => {
+                        card.style.transform = `rotateX(${tiltY}deg) rotateY(${-tiltX}deg)`;
+                    });
+                    
+                    // Apply shake effect to header on significant tilt
+                    if (Math.abs(tiltX) > 1 || Math.abs(tiltY) > 1) {
+                        document.querySelector('h1').style.animation = 'tilt-shake 0.2s ease';
+                        setTimeout(() => {
+                            document.querySelector('h1').style.animation = '';
+                        }, 200);
+                    }
+                });
+            }
+            
+            // Mouse move fallback for desktop
+            document.addEventListener('mousemove', (e) => {
+                const x = (window.innerWidth / 2 - e.clientX) / 25;
+                const y = (window.innerHeight / 2 - e.clientY) / 25;
+                
+                cards.forEach(card => {
+                    card.style.transform = `rotateX(${y}deg) rotateY(${-x}deg)`;
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive IT Portfolio</title>
+    <style>
+        :root {
+            --primary: #6a11cb;
+            --secondary: #2575fc;
+            --accent: #ff3e7f;
+            --text: #ffffff;
+            --bg: #0f172a;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, var(--bg), #1e293b);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            perspective: 1000px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 2rem 0;
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(to right, var(--accent), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 15px rgba(255, 62, 127, 0.3);
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            letter-spacing: 2px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .card {
+            background: rgba(30, 41, 59, 0.7);
+            border-radius: 20px;
+            padding: 2rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .card h2 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        
+        .skill {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .projects img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 1rem;
+            border: 2px solid var(--accent);
+        }
+        
+        .contact {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 62, 127, 0.1);
+            border-radius: 20px;
+            margin-top: 2rem;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .social-links a {
+            color: var(--accent);
+            font-size: 2rem;
+            transition: transform 0.3s;
+        }
+        
+        .social-links a:hover {
+            transform: scale(1.2);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        
+        /* Shake animation */
+        @keyframes tilt-shake {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(1deg); }
+            75% { transform: rotate(-1deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ALEX RIVERA</h1>
+            <div class="tagline">Full Stack Developer & AI Enthusiast</div>
+        </header>
+        
+        <div class="grid">
+            <div class="card about">
+                <h2>About Me</h2>
+                <p>Computer Science graduate specializing in cloud solutions and machine learning. Passionate about creating efficient systems that solve real-world problems. Currently exploring quantum computing applications.</p>
+                <div class="skills">
+                    <div class="skill">Python</div>
+                    <div class="skill">JavaScript</div>
+                    <div class="skill">AWS</div>
+                    <div class="skill">React</div>
+                    <div class="skill">TensorFlow</div>
+                    <div class="skill">Docker</div>
+                </div>
+            </div>
+            
+            <div class="card projects">
+                <h2>Featured Projects</h2>
+                <div class="project">
+                    <img src="https://source.unsplash.com/random/?code,programming" alt="Code Project">
+                    <h3>Neural Network Visualizer</h3>
+                    <p>Interactive tool for visualizing deep learning architectures with real-time performance metrics.</p>
+                </div>
+            </div>
+            
+            <div class="card education">
+                <h2>Education</h2>
+                <p><strong>MSc Computer Science</strong><br>Tech University (2021-2023)</p>
+                <p><strong>BSc Software Engineering</strong><br>State College (2017-2021)</p>
+                <div class="skills">
+                    <div class="skill">Machine Learning</div>
+                    <div class="skill">Distributed Systems</div>
+                    <div class="skill">Cybersecurity</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="contact">
+            <h2>Get In Touch</h2>
+            <p>Looking for collaboration or have an interesting project? Let's connect!</p>
+            <div class="social-links">
+                <a href="#">📧</a>
+                <a href="#">💼</a>
+                <a href="#">🐙</a>
+                <a href="#">🐦</a>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 Alex Rivera | Made with 🖥️ and ❤️</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.querySelector('.container');
+            const cards = document.querySelectorAll('.card');
+            
+            // Device motion detection
+            if (window.DeviceMotionEvent) {
+                window.addEventListener('devicemotion', (e) => {
+                    const acceleration = e.accelerationIncludingGravity;
+                    const tiltX = acceleration.x * 0.1;
+                    const tiltY = acceleration.y * 0.1;
+                    
+                    // Apply tilt effect to all cards
+                    cards.forEach(card => {
+                        card.style.transform = `rotateX(${tiltY}deg) rotateY(${-tiltX}deg)`;
+                    });
+                    
+                    // Apply shake effect to header on significant tilt
+                    if (Math.abs(tiltX) > 1 || Math.abs(tiltY) > 1) {
+                        document.querySelector('h1').style.animation = 'tilt-shake 0.2s ease';
+                        setTimeout(() => {
+                            document.querySelector('h1').style.animation = '';
+                        }, 200);
+                    }
+                });
+            }
+            
+            // Mouse move fallback for desktop
+            document.addEventListener('mousemove', (e) => {
+                const x = (window.innerWidth / 2 - e.clientX) / 25;
+                const y = (window.innerHeight / 2 - e.clientY) / 25;
+                
+                cards.forEach(card => {
+                    card.style.transform = `rotateX(${y}deg) rotateY(${-x}deg)`;
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive IT Portfolio</title>
+    <style>
+        :root {
+            --primary: #6a11cb;
+            --secondary: #2575fc;
+            --accent: #ff3e7f;
+            --text: #ffffff;
+            --bg: #0f172a;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, var(--bg), #1e293b);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            perspective: 1000px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 2rem 0;
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(to right, var(--accent), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 15px rgba(255, 62, 127, 0.3);
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            letter-spacing: 2px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .card {
+            background: rgba(30, 41, 59, 0.7);
+            border-radius: 20px;
+            padding: 2rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .card h2 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        
+        .skill {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .projects img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 1rem;
+            border: 2px solid var(--accent);
+        }
+        
+        .contact {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 62, 127, 0.1);
+            border-radius: 20px;
+            margin-top: 2rem;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .social-links a {
+            color: var(--accent);
+            font-size: 2rem;
+            transition: transform 0.3s;
+        }
+        
+        .social-links a:hover {
+            transform: scale(1.2);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        
+        /* Shake animation */
+        @keyframes tilt-shake {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(1deg); }
+            75% { transform: rotate(-1deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ALEX RIVERA</h1>
+            <div class="tagline">Full Stack Developer & AI Enthusiast</div>
+        </header>
+        
+        <div class="grid">
+            <div class="card about">
+                <h2>About Me</h2>
+                <p>Computer Science graduate specializing in cloud solutions and machine learning. Passionate about creating efficient systems that solve real-world problems. Currently exploring quantum computing applications.</p>
+                <div class="skills">
+                    <div class="skill">Python</div>
+                    <div class="skill">JavaScript</div>
+                    <div class="skill">AWS</div>
+                    <div class="skill">React</div>
+                    <div class="skill">TensorFlow</div>
+                    <div class="skill">Docker</div>
+                </div>
+            </div>
+            
+            <div class="card projects">
+                <h2>Featured Projects</h2>
+                <div class="project">
+                    <img src="https://source.unsplash.com/random/?code,programming" alt="Code Project">
+                    <h3>Neural Network Visualizer</h3>
+                    <p>Interactive tool for visualizing deep learning architectures with real-time performance metrics.</p>
+                </div>
+            </div>
+            
+            <div class="card education">
+                <h2>Education</h2>
+                <p><strong>MSc Computer Science</strong><br>Tech University (2021-2023)</p>
+                <p><strong>BSc Software Engineering</strong><br>State College (2017-2021)</p>
+                <div class="skills">
+                    <div class="skill">Machine Learning</div>
+                    <div class="skill">Distributed Systems</div>
+                    <div class="skill">Cybersecurity</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="contact">
+            <h2>Get In Touch</h2>
+            <p>Looking for collaboration or have an interesting project? Let's connect!</p>
+            <div class="social-links">
+                <a href="#">📧</a>
+                <a href="#">💼</a>
+                <a href="#">🐙</a>
+                <a href="#">🐦</a>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 Alex Rivera | Made with 🖥️ and ❤️</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.querySelector('.container');
+            const cards = document.querySelectorAll('.card');
+            
+            // Device motion detection
+            if (window.DeviceMotionEvent) {
+                window.addEventListener('devicemotion', (e) => {
+                    const acceleration = e.accelerationIncludingGravity;
+                    const tiltX = acceleration.x * 0.1;
+                    const tiltY = acceleration.y * 0.1;
+                    
+                    // Apply tilt effect to all cards
+                    cards.forEach(card => {
+                        card.style.transform = `rotateX(${tiltY}deg) rotateY(${-tiltX}deg)`;
+                    });
+                    
+                    // Apply shake effect to header on significant tilt
+                    if (Math.abs(tiltX) > 1 || Math.abs(tiltY) > 1) {
+                        document.querySelector('h1').style.animation = 'tilt-shake 0.2s ease';
+                        setTimeout(() => {
+                            document.querySelector('h1').style.animation = '';
+                        }, 200);
+                    }
+                });
+            }
+            
+            // Mouse move fallback for desktop
+            document.addEventListener('mousemove', (e) => {
+                const x = (window.innerWidth / 2 - e.clientX) / 25;
+                const y = (window.innerHeight / 2 - e.clientY) / 25;
+                
+                cards.forEach(card => {
+                    card.style.transform = `rotateX(${y}deg) rotateY(${-x}deg)`;
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive IT Portfolio</title>
+    <style>
+        :root {
+            --primary: #6a11cb;
+            --secondary: #2575fc;
+            --accent: #ff3e7f;
+            --text: #ffffff;
+            --bg: #0f172a;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, var(--bg), #1e293b);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            perspective: 1000px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 2rem 0;
+            margin-bottom: 3rem;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(to right, var(--accent), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 15px rgba(255, 62, 127, 0.3);
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            letter-spacing: 2px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .card {
+            background: rgba(30, 41, 59, 0.7);
+            border-radius: 20px;
+            padding: 2rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .card h2 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        
+        .skill {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .projects img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 1rem;
+            border: 2px solid var(--accent);
+        }
+        
+        .contact {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 62, 127, 0.1);
+            border-radius: 20px;
+            margin-top: 2rem;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .social-links a {
+            color: var(--accent);
+            font-size: 2rem;
+            transition: transform 0.3s;
+        }
+        
+        .social-links a:hover {
+            transform: scale(1.2);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        
+        /* Shake animation */
+        @keyframes tilt-shake {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(1deg); }
+            75% { transform: rotate(-1deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ALEX RIVERA</h1>
+            <div class="tagline">Full Stack Developer & AI Enthusiast</div>
+        </header>
+        
+        <div class="grid">
+            <div class="card about">
+                <h2>About Me</h2>
+                <p>Computer Science graduate specializing in cloud solutions and machine learning. Passionate about creating efficient systems that solve real-world problems. Currently exploring quantum computing applications.</p>
+                <div class="skills">
+                    <div class="skill">Python</div>
+                    <div class="skill">JavaScript</div>
+                    <div class="skill">AWS</div>
+                    <div class="skill">React</div>
+                    <div class="skill">TensorFlow</div>
+                    <div class="skill">Docker</div>
+                </div>
+            </div>
+            
+            <div class="card projects">
+                <h2>Featured Projects</h2>
+                <div class="project">
+                    <img src="https://source.unsplash.com/random/?code,programming" alt="Code Project">
+                    <h3>Neural Network Visualizer</h3>
+                    <p>Interactive tool for visualizing deep learning architectures with real-time performance metrics.</p>
+                </div>
+            </div>
+            
+            <div class="card education">
+                <h2>Education</h2>
+                <p><strong>MSc Computer Science</strong><br>Tech University (2021-2023)</p>
+                <p><strong>BSc Software Engineering</strong><br>State College (2017-2021)</p>
+                <div class="skills">
+                    <div class="skill">Machine Learning</div>
+                    <div class="skill">Distributed Systems</div>
+                    <div class="skill">Cybersecurity</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="contact">
+            <h2>Get In Touch</h2>
+            <p>Looking for collaboration or have an interesting project? Let's connect!</p>
+            <div class="social-links">
+                <a href="#">📧</a>
+                <a href="#">💼</a>
+                <a href="#">🐙</a>
+                <a href="#">🐦</a>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 Alex Rivera | Made with 🖥️ and ❤️</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.querySelector('.container');
+            const cards = document.querySelectorAll('.card');
+            
+            // Device motion detection
+            if (window.DeviceMotionEvent) {
+                window.addEventListener('devicemotion', (e) => {
+                    const acceleration = e.accelerationIncludingGravity;
+                    const tiltX = acceleration.x * 0.1;
+                    const tiltY = acceleration.y * 0.1;
+                    
+                    // Apply tilt effect to all cards
+                    cards.forEach(card => {
+                        card.style.transform = `rotateX(${tiltY}deg) rotateY(${-tiltX}deg)`;
+                    });
+                    
+                    // Apply shake effect to header on significant tilt
+                    if (Math.abs(tiltX) > 1 || Math.abs(tiltY) > 1) {
+                        document.querySelector('h1').style.animation = 'tilt-shake 0.2s ease';
+                        setTimeout(() => {
+                            document.querySelector('h1').style.animation = '';
+                        }, 200);
+                    }
+                });
+            }
+            
+            // Mouse move fallback for desktop
+            document.addEventListener('mousemove', (e) => {
+                const x = (window.innerWidth / 2 - e.clientX) / 25;
+                const y = (window.innerHeight / 2 - e.clientY) / 25;
+                
+                cards.forEach(card => {
+                    card.style.transform = `rotateX(${y}deg) rotateY(${-x}deg)`;
+                });
+            });
+        });
+    </script>
+</body>
+</html>
